@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Polyzonia Reports Privacy: Cloudberry Pine</title>
+    <meta name="description" content="How Polyzonia handles the bug and crash reports you choose to send: what a report holds, where it goes, how long it is kept and your rights.">
+    <link rel="icon" href="/images/presskit/cloudberry-pine-logo.png">
+    <link rel="stylesheet" href="/style.css?v=20260806-33">
+    <style>
+        .legal-hero { min-height: 0; padding-bottom: 3rem; }
+        .legal { margin: 0 auto; max-width: 760px; color: var(--mist); font-size: 1.05rem; }
+        .legal h2 { color: var(--cream); font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.2; margin: 3rem 0 1rem; }
+        .legal h2:first-child { margin-top: 0; }
+        .legal p, .legal ul, .legal ol { margin: 0 0 1rem; }
+        .legal li { margin-bottom: 0.5rem; }
+        .legal strong { color: var(--cream); font-weight: 600; }
+        .legal a { color: var(--leaf-bright); }
+        .legal code { color: var(--cream); }
+        .legal .updated { color: var(--mist); font-size: 0.95rem; }
+        .legal .table-wrap { margin: 0 0 1.25rem; overflow-x: auto; }
+        .legal table { border-collapse: collapse; font-size: 0.95rem; min-width: 560px; width: 100%; }
+        .legal th, .legal td { border-bottom: 1px solid var(--line); padding: 0.6rem 0.75rem 0.6rem 0; text-align: left; vertical-align: top; }
+        .legal th { color: var(--cream); font-weight: 600; }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="site-nav nav-solid" id="nav" aria-label="Primary navigation">
+    <a class="nav-brand" href="/">
+        <img class="nav-mark" src="/images/presskit/cloudberry-pine-logo.png" alt="" width="42" height="42">
+        <img class="nav-wordmark" src="/images/cloudberry-pine-wordmark.png" alt="Cloudberry Pine">
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+        <li class="mobile-nav-home"><a href="/">Cloudberry Pine</a></li>
+        <li><a href="/polyzonia/">Polyzonia</a></li>
+        <li><a href="/polypine.html">PolyPine</a></li>
+        <li><a href="/press.html">Press</a></li>
+        <li><a href="/#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main id="main">
+    <header class="page-hero legal-hero">
+        <div class="page-hero-inner">
+            <h1 class="display-title">Polyzonia reports and your privacy</h1>
+            <p class="display-subtitle">What happens to a bug or crash report when you choose to send one.</p>
+        </div>
+    </header>
+
+    <section class="section section-dark">
+        <div class="legal">
+            <p class="updated">Last updated: 9 December 2026</p>
+
+            <h2>Who we are</h2>
+            <p>Polyzonia is made by Cloudberry Pine AB, a Swedish private limited company (aktiebolag). Cloudberry Pine AB is the controller of the personal data in the reports you send.</p>
+            <ul>
+                <li><strong>Name:</strong> Cloudberry Pine AB</li>
+                <li><strong>Organisation number:</strong> 559478-1881</li>
+                <li><strong>Address:</strong> Stigbergsgatan 15, 573 39 Tranås, Sweden</li>
+                <li><strong>Contact for privacy questions:</strong> <a href="mailto:hello@cloudberrypine.com">hello@cloudberrypine.com</a></li>
+            </ul>
+
+            <h2>When this applies</h2>
+            <p>The game sends a report only when you press <strong>Save and send</strong> on a flag (the Flag button's report of a moment in the game), or <strong>Send report</strong> after a crash. Each press sends that one report. The game never remembers a choice to always send, and it never sends anything you did not choose to send.</p>
+            <ul>
+                <li><strong>Save only</strong>, <strong>Cancel</strong> and <strong>Close</strong> send nothing. A saved flag stays on your computer, in your Polyzonia user folder under reports/, and a crash's files under crashes/.</li>
+                <li>A report you chose to send that could not be sent right away (for example, while you are offline) waits in your user folder under outbox/. The game tries again each time it starts, for up to 10 starts or 30 days. Delete it from outbox/ to cancel it. Deleting your saved copy in reports/ does not cancel it.</li>
+                <li>Playing the game without pressing Send sends us nothing.</li>
+            </ul>
+
+            <h2>What a report contains</h2>
+            <p>A report is one zip file, usually 0.1 to 9 MB and at most 32 MB. It holds what we need to see and replay the problem.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Part</th><th>Flag</th><th>Crash</th><th>What it may say about you</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Your note, if you wrote one</td><td>yes</td><td>no</td><td>whatever you chose to write</td></tr>
+                        <tr><td>Two screenshots: the game window and the world</td><td>yes</td><td>no</td><td>what was on the game's screen</td></tr>
+                        <tr><td>Your save at the moment, and the game inputs leading up to it</td><td>yes</td><td>yes</td><td>how you played, and names you gave to animals or things in the game</td></tr>
+                        <tr><td>The game's last log lines</td><td>yes</td><td>yes</td><td>game events and errors, with their times</td></tr>
+                        <tr><td>The game's build, your computer's operating system, processor, memory and graphics card</td><td>yes</td><td>yes</td><td>your hardware</td></tr>
+                        <tr><td>The crash's text report: the error and where in the game's code it happened</td><td>no</td><td>yes</td><td>little</td></tr>
+                        <tr><td>A crash dump: the memory the crash was using</td><td>no</td><td>yes, when it fits</td><td>file paths that may include your Windows user name, and text you typed in the game</td></tr>
+                        <tr><td>A random report id, made fresh for each report</td><td>yes</td><td>yes</td><td>nothing: it is not tied to you or your computer</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p><strong>What we remove before sending:</strong> in every text file, your home folder's path is replaced by <code>~</code>, so your Windows user name does not appear there. A list of file paths the game keeps for itself is left out. The crash dump cannot be cleaned this way, and the crash message says so before you send. We do not ask for sensitive information, such as your health, beliefs or other people's details: please leave it out of your note and of the names you give things in the game.</p>
+            <p><strong>What a report never holds:</strong> a field for your name, email address, Steam account or Steam id, or a device or install id. Your IP address is used while the upload is delivered (see "Where your report goes"), and we do not store it. When the report arrives, we record the country it was sent from, the time and the build.</p>
+
+            <h2>Why we use it, and on what basis</h2>
+            <p>We use reports for one purpose: to find and fix problems in Polyzonia. We group reports of the same problem, replay your save to see it happen, and check that a fix works.</p>
+            <p>The legal basis is your consent (GDPR Article 6(1)(a)), given for each report when you press Send. The line above the button says what is sent, why and for how long. Not sending is as easy as sending, and choosing not to changes nothing in the game.</p>
+            <p>We do not use reports for advertising, profiling or analytics about you, and we make no automated decisions about you. We do not sell reports or share them beyond the service providers that store our reports, run our email and help us develop and test the game.</p>
+
+            <h2>Where your report goes</h2>
+            <p>Your report goes from the game to Cloudflare, which stores it in the EU, and from there to our own computer in Sweden. Service providers that help us develop and test the game may receive parts of it to help fix the problem.</p>
+            <ol>
+                <li><strong>Cloudflare receives it.</strong> Cloudflare, Inc., a company in the United States, is our processor under its Data Processing Addendum. Your upload is handled at the Cloudflare data centre your connection reaches, usually the nearest one, which may be outside the EU and EEA. Cloudflare, Inc. is certified under the EU-US Data Privacy Framework, which the European Commission has decided gives adequate protection (Decision (EU) 2023/1795). Where the Framework does not apply, the addendum applies the Commission's standard contractual clauses (Decision (EU) 2021/914). You can ask us for a copy. Cloudflare uses your IP address to deliver the upload, to limit how many reports one address can send, and to tell us the country. We do not store it. Cloudflare keeps its own short-lived network logs, which include IP addresses, in its data centres in the EU and the United States, partly for us and partly to protect its network. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a></li>
+                <li><strong>It is stored in the EU.</strong> The report is kept in a private Cloudflare R2 storage bucket in R2's EU jurisdiction, which keeps the stored report in the EU. The bucket has no public address, and only our own access key can fetch a report from it. Cloudflare encrypts what it stores with keys it manages.</li>
+                <li><strong>We fetch it to our own computer.</strong> Our computer in Sweden downloads new reports, opens them in a locked-down area with no network access, and groups them. It keeps a small part of each report, and nothing of a report that fails its checks.</li>
+                <li><strong>We look at it to fix the problem.</strong> We read the crash's location in our code, replay your save, and open the screenshots and your note when they help.</li>
+            </ol>
+            <p>To work on a fix, we may give service providers that help us develop and test the game the parts of a report the fix needs: the error, where in our code it happened, the build, your save and game inputs, and your note when it describes the problem. They never receive the crash dump. They work for us under data processing agreements, may not use what we give them to train their models or for any purpose of their own, and may process it in the United States. They receive it under the European Commission's standard contractual clauses (Decision (EU) 2021/914), and you can ask us for a copy. Nothing from your report is copied into our code or its history.</p>
+            <p>We treat the whole report as your personal data, your save and game inputs included, for as long as we keep it. The report has no field for a name or account, but we can tell which report is yours when you give us its id.</p>
+
+            <h2>How long we keep it</h2>
+            <p>We keep each report for 90 days from when it arrives, then delete it.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Copy</th><th>Deleted</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>The report in Cloudflare's storage</td><td>90 days after arrival, by an automatic rule that acts within a day</td></tr>
+                        <tr><td>The summary and any opened copy on our computer</td><td>90 days after arrival</td></tr>
+                        <tr><td>A report that fails our checks</td><td>from our computer at once; from Cloudflare's storage after 90 days, like the rest</td></tr>
+                        <tr><td>A copy on your own computer</td><td>when you delete it: it is your file</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>What we keep longer holds no personal data: the error, where in our code it happened, how many reports showed it, and which builds. We do not keep your save as a test of our game: the tests that check a fix are written by us. Your note never goes into our code or its history.</p>
+
+            <h2>Your rights</h2>
+            <p>To use any of these rights, email <a href="mailto:hello@cloudberrypine.com">hello@cloudberrypine.com</a> with your report's short id. The game shows the id after you send, with a Copy button, and it is also in the report's file name in your reports folder. We hold no name or account to find a report by, so without the id we cannot tell which report is yours.</p>
+            <ul>
+                <li><strong>Delete a report, or withdraw your consent:</strong> we delete the report from storage and from our computer, and mark its id so a late retry from the game is not stored. Withdrawing consent does not affect what we did with the report before.</li>
+                <li><strong>Get a copy of a report:</strong> your own copy is already in your reports folder, unless the game has dropped it (the folder keeps the newest 20). It is the same file we hold, and a zip of plain files you can take anywhere (the right to data portability). Beyond it we hold only the country it was sent from, when it arrived and the build. We do not send a report's file on the short id alone, since you may have posted that id: we first ask for the long id inside your copy (report_id in its report.json), which only the sender has.</li>
+                <li><strong>Correct or restrict a report:</strong> tell us what is wrong in your note and we add your correction, or we delete the report. We can also stop using it while a question is settled.</li>
+                <li><strong>Complain:</strong> you can complain to the Swedish Authority for Privacy Protection, <a href="https://www.imy.se/" target="_blank" rel="noopener">IMY</a>, or to the data protection authority where you live.</li>
+            </ul>
+            <p>We answer within one month, and it costs nothing. We keep your email and our answer for 12 months, to show that we handled your request (our legal obligation under the GDPR).</p>
+
+            <h2>Discord and email</h2>
+            <p>Reports never go to Discord. If you want to talk about a report, you can post its short id on our Discord server. What you post there is covered by <a href="https://discord.com/privacy" target="_blank" rel="noopener">Discord's privacy policy</a>, and Discord stores it in the US.</p>
+            <p>When a new kind of problem appears, our computer sends a short message to a private Discord channel that only we can read. That message holds only the problem's title (the error and where in our code it happened, or the level's name), a count of reports and the builds. It holds nothing from your report that could identify you.</p>
+            <p>The game also shows an address, crash@cloudberrypine.com, that you can email a report's files to instead of sending them. An emailed report comes with your email address and any name you send it with, which we use only to answer you. It is kept in our business email account, used for the same purpose, and deleted 90 days after it arrives, the email with it. Our email provider works for us under a data processing agreement and is certified under the EU-US Data Privacy Framework.</p>
+
+            <h2>Changes to this notice</h2>
+            <p>If we change what a report contains or how we use it, we update this page before a build with the change ships. The date at the top shows the last change. A report is always handled under the notice in force when you sent it.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <span>Cloudberry Pine · Tranås, Sweden</span>
+        <div class="footer-links">
+            <a href="mailto:anton.holmberg@cloudberrypine.com">Email</a>
+            <a href="https://www.youtube.com/@CloudberryPine" target="_blank" rel="noopener">YouTube</a>
+        </div>
+    </div>
+</footer>
+
+<script src="/main.js?v=20260805-4"></script>
+</body>
+</html>

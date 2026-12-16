@@ -54,7 +54,7 @@
 
     <section class="section section-dark">
         <div class="legal">
-            <p class="updated">Last updated: 9 December 2026</p>
+            <p class="updated">Last updated: 16 December 2026</p>
 
             <h2>Who we are</h2>
             <p>Polyzonia is made by Cloudberry Pine AB, a Swedish private limited company (aktiebolag). Cloudberry Pine AB is the controller of the personal data in the reports you send.</p>
@@ -86,6 +86,8 @@
                         <tr><td>Your save at the moment, and the game inputs leading up to it</td><td>yes</td><td>yes</td><td>how you played, and names you gave to animals or things in the game</td></tr>
                         <tr><td>The game's last log lines</td><td>yes</td><td>yes</td><td>game events and errors, with their times</td></tr>
                         <tr><td>The game's build, your computer's operating system, processor, memory and graphics card</td><td>yes</td><td>yes</td><td>your hardware</td></tr>
+                        <tr><td>How the game was shown and how it ran: the window's size, full screen or not, the display scaling, the UI scale and Center HUD settings, the game's language and, for a flag, the frame times, simulation times and game speeds of the last minute</td><td>yes</td><td>yes, without the times</td><td>your screen's size and settings, the language you play in, and how fast the game ran on your computer</td></tr>
+                        <tr><td>Your progress and settings: the levels and Evolutions you have unlocked, your keys, volumes and display settings, and, for a flag sent from a menu, your newest save and the names of the files an update set aside</td><td>yes</td><td>no</td><td>how far you have played, and your settings</td></tr>
                         <tr><td>The crash's text report: the error and where in the game's code it happened</td><td>no</td><td>yes</td><td>little</td></tr>
                         <tr><td>A crash dump: the memory the crash was using</td><td>no</td><td>yes, when it fits</td><td>file paths that may include your Windows user name, and text you typed in the game</td></tr>
                         <tr><td>A random report id, made fresh for each report</td><td>yes</td><td>yes</td><td>nothing: it is not tied to you or your computer</td></tr>
@@ -93,10 +95,10 @@
                 </table>
             </div>
             <p><strong>What we remove before sending:</strong> in the game's log, the crash description and the bookmark, your home folder's path is replaced by <code>~</code>, so your Windows user name does not appear there. A list of file paths the game keeps for itself is left out. The crash dump cannot be cleaned this way, and the crash message says so before you send. Your note and the names you give things in the game are sent as you typed them. We do not ask for sensitive information, such as your health, beliefs or other people's details: please leave it out of your note and of the names you give things in the game.</p>
-            <p><strong>What a report never holds:</strong> a field for your name, email address, Steam account or Steam id, or a device or install id. Your IP address is used while the upload is delivered (see "Where your report goes"), and we do not store it. When the report arrives, we record the country it was sent from, the time and the build.</p>
+            <p><strong>What a report never holds:</strong> a field for your name, email address, Steam account or Steam id, or a device or install id. A report sent from a playtest build is tagged with the Discord user name you typed (see "Playtest play data"). Your IP address is used while the upload is delivered (see "Where your report goes"), and we do not store it. When the report arrives, we record the country it was sent from, the time and the build.</p>
 
             <h2>Why we use it, and on what basis</h2>
-            <p>We use reports for one purpose: to find and fix problems in Polyzonia. We group reports of the same problem, replay your save to see it happen, and check that a fix works.</p>
+            <p>We use reports for one purpose: to find and fix problems in Polyzonia. We group reports of the same problem, replay your save to see it happen, and check that a fix works. A save that an update cannot read reaches us this way, so that we can fix it.</p>
             <p>The legal basis is your consent (GDPR Article 6(1)(a)), given for each report when you press Send. The line above the button says what is sent, why and for how long. Not sending is as easy as sending, and choosing not to changes nothing in the game.</p>
             <p>We do not use reports for advertising, profiling or analytics about you, and we make no automated decisions about you. We do not sell reports or share them beyond the service providers that store our reports, run our email and help us develop and test the game.</p>
 
@@ -142,6 +144,15 @@
             <p>Reports never go to Discord. If you want to talk about a report, you can post its short id on our Discord server. What you post there is covered by <a href="https://discord.com/privacy" target="_blank" rel="noopener">Discord's privacy policy</a>, and Discord stores it in the US.</p>
             <p>When a new kind of problem appears, our computer sends a short message to a private Discord channel that only we can read. That message holds only the problem's title (the error and where in our code it happened, or the level's name), a count of reports, the builds, and the short id of the newest report: the random code the game shows you, which you can post on Discord yourself. It holds nothing from your report that could identify you.</p>
             <p>The game also shows an address, crash@cloudberrypine.com, that you can email a report's files to instead of sending them. An emailed report comes with your email address and any name you send it with, which we use only to answer you. It is kept in our business email account, used for the same purpose, and deleted 90 days after it arrives, the email with it. Our email provider works for us under a data processing agreement and is certified under the EU-US Data Privacy Framework.</p>
+
+            <h2>Playtest play data</h2>
+            <p>If you take part in a Polyzonia playtest, the playtest build sends us information about how you play. You agree to this when you sign up for the playtest, before you get the build. The game we sell, and its demo, never send play data.</p>
+            <p><strong>What is sent:</strong> the levels you start, finish and leave, the goals you reach and how long each took, how long you played and how long the game was paused, idle or in the background, which Evolutions you choose and in what order, your Freeplay worlds' settings, how often the game turned down an action and why, which help you opened, your answers to the questions at the end of a level (two ratings, and a short comment if you write one), your answer when the game asks why you stopped, how fast the game ran, your graphics card, your system's name and version, how many processor cores and how much memory your computer has, your screen's size and settings, the game's language and the build. Each session is tagged with the Discord user name you type when the game first starts, and so are the bug and crash reports you choose to send from the playtest build.</p>
+            <p><strong>What is never sent with it:</strong> your saves, screenshots, anything else you typed in the game (names you give animals or worlds), your Steam account, your Windows user name or your files.</p>
+            <p><strong>Why:</strong> to see where the game is unclear, too slow or too hard, and how it runs on players' computers, so we can fix it. Our legal basis is your consent.</p>
+            <p><strong>How:</strong> the game sends it at the end of each session, or at a later start if it could not then (the game closed unexpectedly, or you were offline), to the same receiver as bug reports. Cloudflare handles the upload, which may pass through servers outside the EU and EEA, and stores it in the EU. We keep it 90 days and then delete it.</p>
+            <p><strong>Your choices:</strong> the playtest build has no switch for play data: if you do not want it sent, leave the playtest and stop playing that build. To have your play data deleted, or to withdraw from the playtest, message us on Discord from the account of that user name, or email <a href="mailto:crash@cloudberrypine.com">crash@cloudberrypine.com</a> with it, and we delete everything tagged with it: play data, bug reports and crash reports.</p>
+            <p><strong>The survey:</strong> if you fill in the playtest survey, your answers are kept in Google Forms with your Discord user name, for the same 90 days.</p>
 
             <h2>Changes to this notice</h2>
             <p>If we change what a report contains or how we use it, we update this page before a build with the change ships. The date at the top shows the last change. A report is always handled under the notice in force when you sent it.</p>

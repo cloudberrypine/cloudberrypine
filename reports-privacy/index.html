@@ -48,7 +48,7 @@
     <header class="page-hero legal-hero">
         <div class="page-hero-inner">
             <h1 class="display-title">Polyzonia reports and your privacy</h1>
-            <p class="display-subtitle">What happens to a bug or crash report when you choose to send one.</p>
+            <p class="display-subtitle">What happens to a bug or crash report the game sends us.</p>
         </div>
     </header>
 
@@ -66,22 +66,22 @@
             </ul>
 
             <h2>When this applies</h2>
-            <p>The game sends a report only when you press <strong>Save and send</strong> on a flag (the Flag button's report of a moment in the game), or <strong>Send report</strong> after a crash. Each press sends that one report. The game never remembers a choice to always send, and it never sends anything you did not choose to send.</p>
+            <p>The game sends a report only when you press <strong>Save and send</strong> on a flag (the Flag button's report of a moment in the game), or <strong>Send report</strong> after a crash or a freeze. Each press sends that one report. The game never remembers a choice to always send, and it never sends anything you did not choose to send. A playtest build is the one exception: it sends crash and freeze reports on its own (see "Playtest crash reports").</p>
             <ul>
                 <li><strong>Save only</strong>, <strong>Cancel</strong> and <strong>Close</strong> send nothing. A saved flag stays on your computer, in your Polyzonia user folder under reports/, and a crash's files under crashes/.</li>
                 <li>A report you chose to send that could not be sent right away (for example, while you are offline) waits in your user folder under outbox/. The game tries again each time it starts, for up to 10 starts or 30 days. Delete it from outbox/ to cancel it. Deleting your saved copy in reports/ does not cancel it.</li>
-                <li>Playing the game without pressing Send sends us nothing.</li>
+                <li>Playing the game without pressing Send sends us nothing, except in a playtest build (see "Playtest crash reports" and "Playtest play data").</li>
             </ul>
 
             <h2>What a report contains</h2>
-            <p>A report is one zip file, usually 0.1 to 9 MB and at most 32 MB. It holds what we need to see and replay the problem.</p>
+            <p>A report is one zip file, usually 0.1 to 9 MB and at most 80 MB. It holds what we need to see and replay the problem.</p>
             <div class="table-wrap">
                 <table>
                     <thead>
                         <tr><th>Part</th><th>Flag</th><th>Crash</th><th>What it may say about you</th></tr>
                     </thead>
                     <tbody>
-                        <tr><td>Your note, if you wrote one</td><td>yes</td><td>no</td><td>whatever you chose to write</td></tr>
+                        <tr><td>Your note, if you wrote one</td><td>yes</td><td>only from a playtest build</td><td>whatever you chose to write</td></tr>
                         <tr><td>Two screenshots: the game window and the world</td><td>yes</td><td>no</td><td>what was on the game's screen</td></tr>
                         <tr><td>Your save at the moment, and the game inputs leading up to it</td><td>yes</td><td>yes</td><td>how you played, and names you gave to animals or things in the game</td></tr>
                         <tr><td>The game's last log lines</td><td>yes</td><td>yes</td><td>game events and errors, with their times</td></tr>
@@ -94,12 +94,12 @@
                     </tbody>
                 </table>
             </div>
-            <p><strong>What we remove before sending:</strong> in the game's log, the crash description and the bookmark, your home folder's path is replaced by <code>~</code>, so your Windows user name does not appear there. A list of file paths the game keeps for itself is left out. The crash dump cannot be cleaned this way, and the crash message says so before you send. Your note and the names you give things in the game are sent as you typed them. We do not ask for sensitive information, such as your health, beliefs or other people's details: please leave it out of your note and of the names you give things in the game.</p>
+            <p><strong>What we remove before sending:</strong> in the game's log, the crash description and the bookmark, your home folder's path is replaced by <code>~</code>, so your Windows user name does not appear there. A list of file paths the game keeps for itself is left out. The crash dump cannot be cleaned this way, and the crash message says so. Your note and the names you give things in the game are sent as you typed them. We do not ask for sensitive information, such as your health, beliefs or other people's details: please leave it out of your note and of the names you give things in the game.</p>
             <p><strong>What a report never holds:</strong> a field for your name, email address, Steam account or Steam id, or a device or install id. A report sent from a playtest build is tagged with the Discord user name you typed (see "Playtest play data"). Your IP address is used while the upload is delivered (see "Where your report goes"), and we do not store it. When the report arrives, we record the country it was sent from, the time and the build.</p>
 
             <h2>Why we use it, and on what basis</h2>
             <p>We use reports for one purpose: to find and fix problems in Polyzonia. We group reports of the same problem, replay your save to see it happen, and check that a fix works. A save that an update cannot read reaches us this way, so that we can fix it.</p>
-            <p>The legal basis is your consent (GDPR Article 6(1)(a)), given for each report when you press Send. The line above the button says what is sent, why and for how long. Not sending is as easy as sending, and choosing not to changes nothing in the game.</p>
+            <p>The legal basis is your consent (GDPR Article 6(1)(a)), given for each report when you press Send. The line above the button says what is sent, why and for how long. Not sending is as easy as sending, and choosing not to changes nothing in the game. For a playtest build's crash and freeze reports, you give your consent when you accept the playtest agreement, before you get the build.</p>
             <p>We do not use reports for advertising, profiling or analytics about you, and we make no automated decisions about you. We do not sell reports or share them beyond the service providers that store our reports, show them to us in a private Discord channel, run our email and help us develop and test the game.</p>
 
             <h2>Where your report goes</h2>
@@ -144,13 +144,18 @@
 
             <h2>Discord and email</h2>
             <p>If you want to talk about a report, you can post its short id on our Discord server. What you post there is covered by <a href="https://discord.com/privacy" target="_blank" rel="noopener">Discord's privacy policy</a>, and Discord stores it in the US.</p>
-            <p>When a report arrives, our computer posts a message about it to a private Discord channel that only we can read, so that we can see it soon, on a phone too. For a bug report, the message holds your note as you typed it and the screenshots, made smaller. For any report, it holds the report's short id, the Discord user name a playtest build tags it with, the level or screen and the game time, the build, your system's name and version, your graphics card and its driver, your screen's size and the game's language, and which parts came with the report. For a bug report sent in a level, it also holds where the camera was and the plant or animal you had selected. For a crash, it also holds the error and where in our code it happened. It never holds the crash dump, your save, your game inputs or the game's log. When many reports show the same crash, we post the first and then only count the rest.</p>
+            <p>When a report arrives, our computer posts a message about it to a private Discord channel that only we can read, so that we can see it soon, on a phone too. For a bug report, the message holds your note as you typed it and the screenshots, made smaller. For a playtest build's crash report, it holds your note too, if you wrote one. For any report, it holds the report's short id, the Discord user name a playtest build tags it with, the level or screen and the game time, the build, your system's name and version, your graphics card and its driver, your screen's size and the game's language, and which parts came with the report. For a bug report sent in a level, it also holds where the camera was and the plant or animal you had selected. For a crash, it also holds the error and where in our code it happened. It never holds the crash dump, your save, your game inputs or the game's log. When many reports show the same crash, we post the first and then only count the rest.</p>
             <p>Discord, Inc., a company in the United States, stores these messages for us. Discord, Inc. is certified under the EU-US Data Privacy Framework, which the European Commission has decided gives adequate protection (Decision (EU) 2023/1795). We delete each message when we delete the report: 90 days after it arrives, or sooner when you ask us to delete it.</p>
             <p>The game also shows an address, crash@cloudberrypine.com, that you can email a report's files to instead of sending them. An emailed report comes with your email address and any name you send it with, which we use only to answer you. It is kept in our business email account, used for the same purpose, and deleted 90 days after it arrives, the email with it. Our email provider works for us under a data processing agreement and is certified under the EU-US Data Privacy Framework.</p>
 
+            <h2>Playtest crash reports</h2>
+            <p>If you take part in a Polyzonia playtest, the playtest build sends us a report on its own when the game crashes or freezes. You agree to this when you sign up for the playtest, before you get the build. The game we sell, and its demo, always ask first.</p>
+            <p>The report holds what "What a report contains" lists for a crash. After a crash, a message says what we get and shows the report's id. It has a box for a note, which is sent when you close the message. A report that could not be sent then is sent when you next start the game, and the game tells you when that report has gone. Bug reports are still sent only when you press Send.</p>
+            <p>The playtest build has no switch for this. If you do not want crash reports sent, or want to withdraw your consent, leave the playtest and stop playing that build. We delete everything tagged with your Discord user name when you ask.</p>
+
             <h2>Playtest play data</h2>
             <p>If you take part in a Polyzonia playtest, the playtest build sends us information about how you play. You agree to this when you sign up for the playtest, before you get the build. The game we sell, and its demo, never send play data.</p>
-            <p><strong>What is sent:</strong> the levels you start, finish and leave, the goals you reach and how long each took, how long you played and how long the game was paused, idle or in the background, which Evolutions you choose and in what order, your Freeplay worlds' settings, how often the game turned down an action and why, which help you opened, your answers to the questions at the end of a level (two ratings, and a short comment if you write one), your answer when the game asks why you stopped, how fast the game ran, your graphics card, your system's name and version, how many processor cores and how much memory your computer has, your screen's size and settings, the game's language and the build. Each session is tagged with the Discord user name you type when the game first starts, and so are the bug and crash reports you choose to send from the playtest build.</p>
+            <p><strong>What is sent:</strong> the levels you start, finish and leave, the goals you reach and how long each took, how long you played and how long the game was paused, idle or in the background, which Evolutions you choose and in what order, your Freeplay worlds' settings, how often the game turned down an action and why, which help you opened, your answers to the questions at the end of a level (two ratings, and a short comment if you write one), your answer when the game asks why you stopped, how fast the game ran, your graphics card, your system's name and version, how many processor cores and how much memory your computer has, your screen's size and settings, the game's language and the build. Each session is tagged with the Discord user name you type when the game first starts, and so are the bug reports you choose to send from the playtest build and the crash and freeze reports it sends on its own.</p>
             <p><strong>What is never sent with it:</strong> your saves, screenshots, anything else you typed in the game (names you give animals or worlds), your Steam account, your Windows user name or your files.</p>
             <p><strong>Why:</strong> to see where the game is unclear, too slow or too hard, and how it runs on players' computers, so we can fix it. Our legal basis is your consent.</p>
             <p><strong>How:</strong> the game sends it at the end of each session, or at a later start if it could not then (the game closed unexpectedly, or you were offline), to the same receiver as bug reports. Cloudflare handles the upload, which may pass through servers outside the EU and EEA, and stores it in the EU. We keep it 90 days and then delete it.</p>
